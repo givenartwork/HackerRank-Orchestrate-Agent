@@ -1,0 +1,12 @@
+# submission artifacts and logs stay out of version control (AGENTS.md)
+log.txt
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+agent-trace/
+submission-stage/
+__pycache__/
+*.pyc
+sample_run.csv
+sample_eval.md
